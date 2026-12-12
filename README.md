@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=icarowuandson&show_icons=true&theme=radical" />
+  <img src="./profile/stats.svg" alt="Stats" />
 </p>
 
 ---
