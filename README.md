@@ -1,7 +1,8 @@
 <h1 align="center">Olá, eu sou o Ícaro 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Web e Mobile</b>
+  <b>Desenvolvedor Full-Stack · TypeScript de ponta a ponta</b><br/>
+  Construo SaaS, plataformas de saúde e educação e apps mobile, do banco de dados ao deploy.
 </p>
 
 <p align="center">
@@ -19,6 +20,21 @@
 
 ---
 
+### 🛠️ Projetos em produção
+
+A maior parte do meu trabalho é para clientes e fica em repositórios privados. Estes são alguns que estão no ar:
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[Minasoko](https://minasoko.pages.dev)** · [código](https://github.com/IcaroWuandson/minasoko) | Jogo 3D de ação e furtividade para navegador, ambientado num Japão feudal alagado | TypeScript, Three.js, Rapier, Vite |
+| **[LumeX](https://linq-app.vercel.app)** | Plataforma SaaS de atendimento com agentes de IA para WhatsApp e Instagram, com CRM integrado | Next.js, Fastify, Drizzle, PostgreSQL, Redis |
+| **[Flashly](https://flashly-web.vercel.app)** | Plataforma de estudos para ENEM, concursos e faculdade: flashcards, questões, resumos e planos de estudo | Next.js, Supabase, Stripe, Redis |
+| **[Soltrion](https://frontend-ipsolar.vercel.app)** | Painel de gestão para integradores de energia solar | Next.js, Fastify, Drizzle, PostgreSQL |
+| **[SAS Educa](https://sas-educa-temp.vercel.app)** | Plataforma de gestão educacional | Next.js, Tailwind CSS |
+| **Plataforma de telemedicina** | Teleconsulta por vídeo com painel web, API e app mobile | Next.js, LiveKit, Fastify, React Native (Expo) |
+
+---
+
 ### 🚀 Tecnologias que uso no meu dia a dia
 
 <div align="center">
@@ -30,9 +46,17 @@
 <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+
 <!-- Banco de dados, testes e serviços -->
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" />
 <img src="https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
 <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
 
 <!-- IDEs -->
