@@ -26,10 +26,10 @@ A maior parte do meu trabalho é para clientes e fica em repositórios privados.
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **SAS Saúde** | Plataforma de telemedicina: teleconsulta por vídeo com painel web, API e app mobile | Next.js, LiveKit, Fastify, React Native (Expo) |
-| **[LumeX](https://linq-app.vercel.app)** | Plataforma SaaS de atendimento com agentes de IA para WhatsApp e Instagram, com CRM integrado | Next.js, Fastify, Drizzle, PostgreSQL, Redis |
-| **[Soltrion](https://frontend-ipsolar.vercel.app)** | Painel de gestão para integradores de energia solar | Next.js, Fastify, Drizzle, PostgreSQL |
-| **[SAS Educa](https://sas-educa-temp.vercel.app)** | Plataforma de gestão educacional | Next.js, Tailwind CSS |
+| **[SAS Saúde](https://app.sassaude.com.br)** | Plataforma de telemedicina: teleconsulta por vídeo com painel web, API e app mobile | Next.js, LiveKit, Fastify, React Native (Expo) |
+| **[LumeX](https://crm.faroltech.io)** | Plataforma SaaS de atendimento com agentes de IA para WhatsApp e Instagram, com CRM integrado | Next.js, Fastify, Drizzle, PostgreSQL, Redis |
+| **[Soltrion](https://app.soltrion.com.br)** | Painel de gestão para integradores de energia solar | Next.js, Fastify, Drizzle, PostgreSQL |
+| **[SAS Educa](https://edu.sassaude.com.br)** | Plataforma de gestão educacional | Next.js, Tailwind CSS |
 
 ---
 
